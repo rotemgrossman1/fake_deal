@@ -1,0 +1,14 @@
+# OS Junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependencies (if we use them later)
+node_modules/
+
+# Security (CRITICAL)
+*.pem
+key.pem
+.env
