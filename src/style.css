@@ -18,17 +18,34 @@
     border: 1px solid #e0e0e0;
 }
 
+/*green theme for good deal banners*/
+.fdd-status-green {
+    background-color: #e6fffa; /* Light Green Background */
+    border-left: 6px solid #00b894; /* Strong Green Stripe */
+    border: 1px solid #00b894;
+}
+
+/*yellow theme for not unchanged deal banners*/
+.fdd-status-yellow {
+    background-color: #fffce6; /* Light Yellow Background */
+    border-left: 6px solid #f1c40f; /* Strong Yellow Stripe */
+    border: 1px solid #f1c40f;
+}
+
 /*header text style*/
 .fdd-header {
     font-weight: 700;/* bold font weight */
     font-size: 14px; /* larger font size for header */
     text-transform: uppercase; /* uppercase text */
-    display: flexq; /* flex display */
+    display: flex; /* flex display */
     align-items: center; /* center align items vertically */
     gap: 8px; /* space between icon and text */
     
 }
 .fdd-text-red { color: #d91e18; }
+.fdd-text-green { color: #00b894; }
+.fdd-text-yellow { color: #d35400; }
+
 
 /* The Description Text */
 .fdd-description {
