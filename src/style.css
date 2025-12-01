@@ -1,0 +1,53 @@
+/* the main container for our banner */
+.fdd-banner {/* styles for the banner container */
+    padding: 15px; /* padding around the banner */
+    margin:15px 0;/* vertical margin */
+    border-radius: 8px; /* rounded corners */
+    font-family: "Amazon Ember", Arial, sans-serif; /* match amazons font*/
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* subtle shadow for depth */
+    display:flex; /* use flexbox for layout */
+    flex-direction: column; /* stack items vertically */
+    gap: 10px; /* space between items */
+    animation: fadeIn 0.5s ease-in-out; /* fade-in animation */
+}
+
+/*red theme for fake deal banners*/
+.fdd-status-red {
+    background-color: #fff4f4; /* Light Red Background */
+    border-left: 6px solid #d91e18; /* Strong Red Stripe */
+    border: 1px solid #e0e0e0;
+}
+
+/*header text style*/
+.fdd-header {
+    font-weight: 700;/* bold font weight */
+    font-size: 14px; /* larger font size for header */
+    text-transform: uppercase; /* uppercase text */
+    display: flexq; /* flex display */
+    align-items: center; /* center align items vertically */
+    gap: 8px; /* space between icon and text */
+    
+}
+.fdd-text-red { color: #d91e18; }
+
+/* The Description Text */
+.fdd-description {
+    font-size: 13px;
+    color: #333;
+    line-height: 1.4;
+}
+
+/* The Verdict Box at the bottom */
+.fdd-verdict {
+    font-weight: 700;
+    font-size: 13px;
+    margin-top: 5px;
+    padding-top: 8px;
+    border-top: 1px dashed #ccc;
+}
+
+/* Simple fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

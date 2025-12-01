@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Fake Deal Detector",
+  "version": "1.0",
+  "description": "Reveals if a Black Friday deal is actually a bargain or a scam.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.amazon.com/*", "*://www.amazon.co.uk/*"],
+      "js": ["src/content.js"],
+      "css": ["src/style.css"]
+    }
+  ],
+  "permissions": []
+}
